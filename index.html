@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Math </title>
+
+
+<script>
+      window.MathJax = {
+        options: {
+          enableMenu: true            // right-click context menu
+        },
+        chtml: {
+          displayOverflow: 'linebreak', // display equations wrap instead of overflowing
+          linebreaks: {
+            inline: true,             // allow breaking
+            width: '100%',            // break to fit the container width
+            lineleading: 0.2
+          }
+        }
+      };
+    </script>
+
+
+ <script>
+      // Re-typeset when the width changes (rotation, resizing the window/devtools)
+      (function () {
+        var t, lastW = window.innerWidth;
+        window.addEventListener('resize', function () {
+          clearTimeout(t);
+          t = setTimeout(function () {
+            if (window.innerWidth === lastW || !window.MathJax || !MathJax.startup) return;
+            lastW = window.innerWidth;
+            MathJax.startup.promise = MathJax.startup.promise.then(function () {
+              MathJax.startup.document.state(0);
+              return MathJax.typesetPromise();
+            });
+          }, 150);
+        });
+      })();
+    </script>
+
+    <!-- MathJax 4: automatic line breaking + context menu -->
+    <script id="MathJax-script" async
+            src="https://cdn.jsdelivr.net/npm/mathjax@4/mml-chtml.js"></script>
+
+
+
+
+</head>
+<body>
+    
+  <?php include 'navigation.php'; ?>   
+
+<header>
+    <h1>Math Unpack</h1>
+    <p>Let's solve this equation step by step</p>
+</header>
+
+<main>
+
+<!-- !st equation -->
+<section>
+     <h2 class="subHead">Solve for g:</h2>
+     <h2><math display="block"><mn>5</mn>
+         <mi>u</mi><mo>(</mo><mn>9</mn><mi>g</mi><mo>-</mo><msup>
+        <mn>13</mn><mn>2</mn></msup><mo>)</mo><mo>=</mo><mn>31</mn></math></h2>
+
+<details>
+  <summary class="step">First Step</summary>
+  <p>Multiply each term in the parentheses by <math><mn>5</mn><mi>u</mi></math></p>
+  <p><math display="block"><mn>45</mn><mi>g</mi><mi>u</mi><mo>-</mo><mo>&#xA0;</mo><mn>845</mn><mi>u</mi><mo>=</mo><mn>31</mn></math></p>
+</details>
+
+<details>
+  <summary class="step">Second Step</summary>
+  <p>Add <math><mn>845</mn><mi>u</mi></math> to both sides to cancel the negitive.</p>
+  <p><math display="block"><mtable><mtr><mtd><mn>45</mn><mi>g</mi><mi>u</mi></mtd><mtd><mo>-</mo><mn>845</mn><mi>u</mi></mtd><mtd><mo>=</mo></mtd><mtd><mn>31</mn></mtd></mtr><mtr><mtd/><mtd><mo mathcolor="#009447">+</mo><mn mathcolor="#009447">845</mn><mi mathcolor="#009447">u</mi></mtd><mtd/><mtd><mo mathcolor="#009447">+</mo><mn mathcolor="#009447">845</mn><mi mathcolor="#009447">u</mi></mtd></mtr></mtable></math></p>
+
+  <p>Now it becomes:</p>
+
+  <p><math display="block"><mn>45</mn><mi>g</mi><mi>u</mi><mo>=</mo><mn>845</mn><mi>u</mi><mo>+</mo><mn>31</mn></math>
+</details></p>
+
+<details>
+  <summary class="step">Third Step</summary>
+  <p>Divide both sides with <math><mn>45</mn><mi>u</mi></math></p>
+  <p><math display="block"><mfrac><mrow><mn>45</mn><mi>g</mi><mi>u</mi></mrow><mrow><mn mathcolor="#009947">45</mn><mi mathcolor="#009947">u</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>845</mn><mi>u</mi><mo>+</mo><mn>31</mn></mrow><mrow><mn mathcolor="#009447">45</mn><mi mathcolor="#009447">u</mi></mrow></mfrac></math></p>
+</details>
+
+  <details>
+    <summary class="step">Fouth Step</summary>
+      <p>This is a far as it can be solved, this is our answer: </p>
+      <p><math display="block"><mi mathcolor="#0000ff">g</mi><mo mathcolor="#0000ff">=</mo><mfrac mathcolor="#0000ff"><mrow><mn mathcolor="#0000ff">845</mn><mi mathcolor="#0000ff">u</mi><mo mathcolor="#0000ff">=</mo><mn mathcolor="#0000ff">31</mn></mrow><mrow><mn mathcolor="#0000ff">45</mn><mi mathcolor="#0000ff">u</mi></mrow></mfrac></math></p>
+  </details>
+    
+
+
+<section>
+   <h2 class="subHead">Solve for y:</h2>
+     <h2><math display="block"><mn>6</mn><mi>y</mi><mo>=</mo><mn>4</mn><mi>r</mi><mo>(</mo><mn>5</mn><mo>+</mo><msup><mn>7</mn><mn>2</mn></msup><mo>)</mo></math></h2>
+  <details>
+    <summary class="step">First Step</summary>
+    <p>Solve any exponents.</p>
+    <math display="block"><mn>6</mn><mi>y</mi><mo>=</mo><mn>4</mn><mi>r</mi><mo>(</mo><mn>5</mn><mo>+</mo><mn>49</mn><mo>)</mo></math>
+  </details>
+
+   <details>
+    <summary class="step">Second Step</summary>
+    <p>Add the terms in the parentheses.</p>
+    <math display="block"><mn>6</mn><mi>y</mi><mo>=</mo><mn>4</mn><mi>r</mi><mo>&#xb7;</mo><mn>54</mn></math>
+  </details>
+
+   <details>
+    <summary class="step">Third Step</summary>
+    <p>Multiply the terms on the right.</p>
+    <math display="block"><mn>6</mn><mi>y</mi><mo>=</mo><mn>216</mn><mi>r</mi></math>
+  </details>
+
+  <details>
+    <summary class="step">Forth Step</summary>
+    <p>Divide both sides by 216</p>
+    <math display="block"><mfrac><mrow><mn>6</mn><mi>y</mi></mrow><mn mathcolor="#009447">216</mn></mfrac><mo>=</mo><mfrac><mrow><mn>216</mn><mi>r</mi></mrow><mn mathcolor="#009447">216</mn></mfrac></math>
+  </details>
+
+   <details>
+    <summary class="step">Fifth Step</summary>
+    <math display="block"><mfrac mathcolor="#0000ff"><mi mathcolor="#0000ff">y</mi><mn mathcolor="#0000ff">36</mn></mfrac><mo mathcolor="#0000ff">=</mo><mi mathcolor="#0000ff">r</mi></math>
+
+    <p> Now flip</p>
+
+      <math display="block"><mi mathcolor="#0000ff">r</mi><mo mathcolor="#0000ff">=</mo><mfrac mathcolor="#0000ff"><mi mathcolor="#0000ff">y</mi><mn mathcolor="#0000ff">36</mn></mfrac></math>
+  </details>
+</section>
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+</main>
+
+ <script src="https://code.jquery.com/jquery-3.3.1.js"></script>
+	  <script src="script.js"></script>
+
+<footer>
+    <p>Math Unpack &bull; Let's solve these step by step</p>
+</footer>
+
+</body>
+</html>
